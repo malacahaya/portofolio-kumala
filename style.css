@@ -1,0 +1,430 @@
+/* DASAR */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px 7%;
+    font-family: Arial, sans-serif;
+    background-color: #F8F3EB;
+    color: #55483D;
+    line-height: 1.8;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #DCCBBB;
+    margin: 35px 0;
+}
+
+/* HEADER DAN NAVIGASI */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: #795C48;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #795C48;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B18A68;
+}
+
+/* HOME */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    padding: 65px 0;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #A98262;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    color: #72543F;
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.hero-text h3 {
+    color: #A98262;
+    font-size: 17px;
+}
+
+.hero-text p {
+    max-width: 500px;
+}
+
+/* FOTO PROFIL */
+.hero-image {
+    flex: 0 0 35%;
+    position: relative;
+    padding: 12px;
+}
+
+.hero-image::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 85%;
+    height: 85%;
+    border: 2px solid #C6A98D;
+    border-radius: 18px;
+    z-index: 0;
+}
+
+.hero-image img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* TOMBOL HOME */
+.hero-button {
+    display: inline-block;
+    background-color: #B99576;
+    color: #FFFFFF;
+    padding: 11px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #8E6D52;
+}
+
+/* JUDUL BAGIAN */
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.media-heading h2 {
+    color: #72543F;
+    font-size: 30px;
+    margin: 5px 0;
+}
+
+/* OVERVIEW */
+.overview {
+    padding: 25px 0;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.info-card {
+    background-color: #EFE5D8;
+    padding: 25px;
+    border-radius: 12px;
+    border-bottom: 3px solid #B99576;
+}
+
+.info-card h3 {
+    color: #795C48;
+    margin-top: 0;
+}
+
+.info-card li {
+    margin-bottom: 9px;
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #F8F3EB;
+    font-size: 13px;
+}
+
+th {
+    background-color: #DCC8B5;
+    color: #634B39;
+}
+
+td, th {
+    border: 1px solid #DCCBBB;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+td ul {
+    padding-left: 18px;
+}
+
+/* ABOUT ME */
+.about {
+    padding: 25px 0;
+}
+
+.about-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background-color: #EDE1D3;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.about-number {
+    font-size: 38px;
+    font-weight: bold;
+    color: #B18A68;
+}
+
+.about-intro h3,
+.about-card h3,
+.media-card h3 {
+    color: #795C48;
+    margin-top: 0;
+}
+
+.about-intro p {
+    margin-bottom: 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.about-card {
+    padding: 20px 5px;
+    border-bottom: 1px solid #CDB59F;
+}
+
+.card-number {
+    color: #A98262;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* MEDIA */
+.media-section {
+    margin-top: 50px;
+}
+
+.media-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.media-card {
+    background-color: #F1E8DD;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+audio {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 10px;
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 15px 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+.media-card a {
+    color: #795C48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.media-card a:hover {
+    color: #B18A68;
+}
+
+/* CONTACT */
+.contact {
+    padding: 25px 0;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background-color: #EFE5D8;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    color: #795C48;
+    margin-bottom: 5px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 18px;
+    border: 1px solid #D4BFA9;
+    border-radius: 6px;
+    background-color: #FBF8F3;
+    color: #55483D;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #A98262;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #795C48;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: #998575;
+    font-size: 13px;
+    padding: 15px 0;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px 5%;
+    }
+
+    .top-header {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    nav {
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 25px;
+        padding: 35px 0;
+    }
+
+    .hero-image {
+        width: 75%;
+        max-width: 300px;
+    }
+
+    .hero-text h1 {
+        font-size: 31px;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .overview-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro {
+        padding: 20px;
+    }
+
+    .info-card,
+    .media-card {
+        padding: 20px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+}
