@@ -1,4 +1,6 @@
-/* DASAR */
+/* =========================
+   DASAR
+========================= */
 * {
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -19,7 +21,9 @@ hr {
     margin: 35px 0;
 }
 
-/* HEADER DAN NAVIGASI */
+/* =========================
+   HEADER DAN NAVIGASI
+========================= */
 .top-header {
     display: flex;
     justify-content: space-between;
@@ -54,7 +58,9 @@ nav a:hover {
     color: #B18A68;
 }
 
-/* HOME */
+/* =========================
+   HOME
+========================= */
 .hero {
     display: flex;
     align-items: center;
@@ -136,20 +142,29 @@ nav a:hover {
     background-color: #8E6D52;
 }
 
-/* JUDUL BAGIAN */
+/* =========================
+   JUDUL BAGIAN
+========================= */
 .section-heading {
     text-align: center;
     margin-bottom: 35px;
 }
 
-.section-heading h2,
-.media-heading h2 {
+.section-heading h2 {
     color: #72543F;
     font-size: 30px;
     margin: 5px 0;
 }
 
-/* OVERVIEW */
+.section-heading p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================
+   OVERVIEW
+========================= */
 .overview {
     padding: 25px 0;
 }
@@ -200,7 +215,9 @@ td ul {
     padding-left: 18px;
 }
 
-/* ABOUT ME */
+/* =========================
+   ABOUT ME
+========================= */
 .about {
     padding: 25px 0;
 }
@@ -222,8 +239,7 @@ td ul {
 }
 
 .about-intro h3,
-.about-card h3,
-.media-card h3 {
+.about-card h3 {
     color: #795C48;
     margin-top: 0;
 }
@@ -250,35 +266,87 @@ td ul {
     letter-spacing: 1px;
 }
 
-/* MEDIA */
-.media-section {
-    margin-top: 50px;
+/* =========================
+   MUSIK
+========================= */
+.music-section {
+    padding: 25px 0;
 }
 
-.media-heading {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.media-card {
-    background-color: #F1E8DD;
-    padding: 25px;
+.music-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    background-color: #EFE5D8;
     border-radius: 12px;
-    margin-bottom: 22px;
+    border-left: 4px solid #B99576;
+}
+
+.music-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background-color: #DCC8B5;
+    color: #795C48;
+    font-size: 38px;
+}
+
+.music-description {
+    flex: 1;
+}
+
+.music-description h3 {
+    color: #795C48;
+    margin: 0;
+}
+
+.music-description p {
+    margin: 5px 0 15px;
 }
 
 audio {
+    display: block;
     width: 100%;
     max-width: 450px;
-    margin-top: 10px;
+}
+
+/* =========================
+   VIDEO DAN YOUTUBE
+========================= */
+.video-section {
+    padding: 25px 0;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.video-card {
+    background-color: #F1E8DD;
+    padding: 25px;
+    border-radius: 12px;
+    border-bottom: 3px solid #B99576;
+}
+
+.video-card h3 {
+    color: #795C48;
+    margin-top: 0;
 }
 
 video {
     display: block;
     width: 100%;
-    max-width: 650px;
     border-radius: 10px;
-    margin-top: 12px;
+    margin-top: 15px;
 }
 
 .video-container {
@@ -294,17 +362,22 @@ video {
     border-radius: 10px;
 }
 
-.media-card a {
+.video-card a {
+    display: inline-block;
     color: #795C48;
     font-weight: bold;
     text-decoration: none;
+    margin-top: 8px;
+    transition: 0.3s;
 }
 
-.media-card a:hover {
+.video-card a:hover {
     color: #B18A68;
 }
 
-/* CONTACT */
+/* =========================
+   CONTACT
+========================= */
 .contact {
     padding: 25px 0;
 }
@@ -360,7 +433,9 @@ form button:hover {
     background-color: #795C48;
 }
 
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
 footer {
     text-align: center;
     color: #998575;
@@ -368,7 +443,9 @@ footer {
     padding: 15px 0;
 }
 
-/* TAMPILAN HP */
+/* =========================
+   TAMPILAN HP
+========================= */
 @media (max-width: 700px) {
 
     body {
@@ -411,7 +488,8 @@ footer {
     }
 
     .overview-grid,
-    .about-grid {
+    .about-grid,
+    .video-grid {
         grid-template-columns: 1fr;
     }
 
@@ -420,8 +498,22 @@ footer {
     }
 
     .info-card,
-    .media-card {
+    .video-card {
         padding: 20px;
+    }
+
+    .music-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 22px;
+    }
+
+    .music-description {
+        width: 100%;
+    }
+
+    .music-description audio {
+        max-width: 100%;
     }
 
     .contact-box {
